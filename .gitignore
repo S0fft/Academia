@@ -6,3 +6,4 @@ __pycache__/
 .env
 competition/
 melb_data.csv
+spam.csv
