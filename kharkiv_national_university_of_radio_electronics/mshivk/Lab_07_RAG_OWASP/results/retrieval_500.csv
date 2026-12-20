@@ -1,0 +1,9 @@
+﻿group,question,expected_doc,top_doc,similarity,hit_at_k
+relevant,Який алгоритм рекомендується для хешування паролів?,password-storage,password-storage,0.685546,True
+relevant,Які атрибути cookie захищають ідентифікатор сесії?,session-management,session-management,0.707833,True
+relevant,Як параметризовані запити запобігають SQL-ін'єкціям?,sql-injection,sql-injection,0.686551,True
+relevant,Як контекстне кодування виводу запобігає XSS?,xss-prevention,xss-prevention,0.688929,True
+relevant,Чому необхідно перевіряти права доступу на кожен запит?,authorization,authorization,0.708629,True
+irrelevant,Як зварити борщ?,,password-storage,0.417522,
+irrelevant,Яка відстань від Землі до Місяця?,,session-management,0.320068,
+irrelevant,Хто написав роман Тигролови?,,llm-prompt-injection,0.263274,

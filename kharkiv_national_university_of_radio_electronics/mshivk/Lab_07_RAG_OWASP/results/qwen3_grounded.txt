@@ -1,0 +1,96 @@
+Модель: qwen3-vl:4b-instruct
+Запитання: Який алгоритм рекомендується для хешування паролів?
+
+Відповідь:
+Рекомендований алгоритм для хешування паролів — **Argon2id** з наступними настройками:  
+- мінімальна пам’ятна витрата: 19 MiB,  
+- кількість ітерацій: 2,  
+- паралельність: 1.  
+[1, 2]
+
+Якщо Argon2id недоступний, використовуйте **scrypt** з настройками:  
+- N = 2^17 (128 MiB),  
+- r = 8 (1024 байт),  
+- p = 1.  
+[2, 4]
+
+Для старих систем з **bcrypt** — використовуйте робочий фактор 10 або більше.  
+[2]
+
+Для відповіді на запитання — **Argon2id** є найбільш рекомендованим.  
+[1, 2]
+
+Джерела:
+[1] Password Storage Cheat Sheet › Password Hashing Algorithms: https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html#password-hashing-algorithms
+[2] Password Storage Cheat Sheet › Introduction: https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html#introduction
+[4] Password Storage Cheat Sheet › Password Hashing Algorithms > scrypt: https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html#scrypt
+
+Найвища схожість: 0.6825
+Поріг релевантності: 0.5416
+Час виконання: 36.96 с
+
+Знайдені фрагменти:
+
+[1]
+Password Storage Cheat Sheet | Section: Password Hashing Algorithms
+Some modern hashing algorithms have been specifically designed to securely store passwords. This means that they should be slow (unlike algorithms such as MD5 and SHA-1, which were designed to be fast), and you can change how slow they are by changing the work factor.
+
+You do not need to hide which password hashing algorithm is used by an application. If you utilize a modern password hashing algorithm with proper configuration parameters, it should be safe to state in public which password hashing algorithms are in use and be listed here.
+
+When selecting a password hashing algorithm, developers should prefer modern algorithms that are designed to resist both GPU-based and memory-based attacks.
+Where available, newer algorithms should be chosen for new applications, while older algorithms may still be acceptable for legacy systems with appropriate configuration.
+
+Three hashing algorithms that should be considered.
+
+[2]
+Password Storage Cheat Sheet | Section: Introduction
+To sum up our recommendations:
+
+- **Use Argon2id with a minimum configuration of 19 MiB of memory, an iteration count of 2, and 1 degree of parallelism.**
+- **If Argon2id is not available, use scrypt with a minimum CPU/memory cost parameter of (2^17), a minimum block size of 8 (1024 bytes), and a parallelization parameter of 1.**
+- **For legacy systems using bcrypt, use a work factor of 10 or more and with a password limit of 72 bytes.**
+- **If FIPS-140 compliance is required, use PBKDF2 with a work factor of 600,000 or more and set with an internal hash function of HMAC-SHA-256.**
+- **Consider using a pepper to provide additional defense in depth (though alone, it provides no additional secure characteristics).**
+
+[3]
+Password Storage Cheat Sheet | Section: Password Hashing Algorithms > bcrypt > Pre-Hashing Passwords with bcrypt
+An alternative approach is to pre-hash the user-supplied password with a fast algorithm such as SHA-2, HMAC, or BLAKE3 and then to hash the resulting hash value with bcrypt (i.e., `bcrypt(H($password), $salt, $cost)`).
+This can be **dangerous** because of null bytes in the hash output value and because of password shucking.
+
+The original bcrypt expects a null terminated password string, this means that the hash value will only be used to the first null byte in the hash value. (`bcrypt(H($password), $salt, $cost) == bcrypt("", $salt, $cost)` if `H($password)[0] == 0`)
+This increases the chance of finding a collision when combining bcrypt with other hash functions and can be avoided by encoding the hash value to printable string with something like base64.
+base64 can increase the length of the hash value above 72 characters and so there is a bit of truncation for large hash values from hashes like SHA-512, this is negligible.
+
+[4]
+Password Storage Cheat Sheet | Section: Password Hashing Algorithms > scrypt
+scrypt is a password-based key derivation function created by Colin Percival. While Argon2id should be the best choice for password hashing, scrypt should be used when the former is not available.
+
+Like Argon2id, scrypt has three parameters that can be configured: the minimum memory cost parameter (N), the blocksize (r), and the degree of parallelism (p). Use one of the following settings:
+
+- N=2^17 (128 MiB), r=8 (1024 bytes), p=1
+- N=2^16 (64 MiB), r=8 (1024 bytes), p=2
+- N=2^15 (32 MiB), r=8 (1024 bytes), p=3
+- N=2^14 (16 MiB), r=8 (1024 bytes), p=5
+- N=2^13 (8 MiB), r=8 (1024 bytes), p=10
+
+These configuration settings provide a similar minimal level of defense, with the main trade-off between parallelism and RAM usage.
+
+[5]
+Password Storage Cheat Sheet | Section: Introduction
+This cheat sheet advises you on the proper methods for storing passwords for authentication. When passwords are stored, they must be protected from an attacker even if the application or database is compromised. Fortunately, a majority of modern languages and frameworks provide built-in functionality to help store passwords safely.
+
+Passwords should never be stored in plain text. Instead, they must be protected using strong, slow hashing algorithms such as Argon2id, bcrypt, or PBKDF2. A unique salt must be added to each password to prevent attackers from using precomputed lookup tables like rainbow tables. Fast hashing algorithms such as SHA‑256 are not suitable for password storage because they allow attackers to perform large numbers of guesses quickly. Using slow, memory‑hard algorithms makes brute‑force attacks significantly more difficult, expensive, and time‑consuming.
+
+To sum up our recommendations:
+
+[6]
+Password Storage Cheat Sheet | Section: Background > Hashing vs Encryption
+Hashing and encryption can keep sensitive data safe, but in almost all circumstances, **Passwords should be securely hashed using modern, adaptive hashing algorithms (e.g., Argon2id, bcrypt, or PBKDF2), rather than encrypted or stored in plaintext.**
+
+Because **hashing is a one-way function** (i.e., it is impossible to "decrypt" a hash and obtain the original plaintext value), it is the most appropriate approach for password validation. Even if an attacker obtains the hashed password, they cannot use it to log in as the victim.
+
+Since **encryption is a two-way function**, attackers can retrieve the original plaintext from the encrypted data. It can be used to store data such as a user's address since this data is displayed in plaintext on the user's profile. Hashing their address would result in a garbled mess.
+
+The only time encryption should be used in passwords is in edge cases where it is necessary to obtain the original plaintext password. This might be necessary if the application needs to use the password to authenticate with another system that does not support a modern way to programmatically grant access, such as OpenID Connect (OIDC). Wherever possible, an alternative architecture should be used to avoid the need to store passwords in an encrypted form.
+
+For further guidance on encryption, see the Cryptographic Storage Cheat Sheet.

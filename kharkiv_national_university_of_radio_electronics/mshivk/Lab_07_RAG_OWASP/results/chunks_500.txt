@@ -1,0 +1,11 @@
+Чанків: 889; довжина min/avg/max: 130/382/500
+ authentication               134
+ authorization                95
+ input-validation             33
+ llm-prompt-injection         117
+ logging                      103
+ password-storage             65
+ session-management           186
+ sql-injection                42
+ xss-prevention               114
+Чанків із кодом: 39
