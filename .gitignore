@@ -14,3 +14,8 @@ spam.csv
 /kharkiv_national_university_of_radio_electronics/mshivk/Lab_07_RAG_OWASP/data/chroma/
 /kharkiv_national_university_of_radio_electronics/mshivk/Lab_07_RAG_OWASP/data/chunks_500.jsonl
 /kharkiv_national_university_of_radio_electronics/mshivk/Lab_07_RAG_OWASP/data/chunks_3000.jsonl
+
+.pytest_cache/
+instance/*.sqlite3
+
+instance/secret.key

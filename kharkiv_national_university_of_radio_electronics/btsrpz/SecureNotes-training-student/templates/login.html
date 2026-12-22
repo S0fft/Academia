@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+{% block title %}Вхід — SecureNotes{% endblock %}
+
+{% block content %}
+<section class="card small-card">
+    <h1>Вхід</h1>
+
+    <form method="post">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+
+        <label>
+            Ім’я користувача
+            <input name="username" required autofocus>
+        </label>
+
+        <label>
+            Пароль
+            <input name="password" type="password" required>
+        </label>
+
+        <button type="submit">Увійти</button>
+    </form>
+</section>
+{% endblock %}

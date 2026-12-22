@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="uk">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}SecureNotes{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+  <header>
+    <a class="brand" href="{{ url_for('notes.index') }}">
+      SecureNotes <span>навчальна версія</span>
+    </a>
+    <nav>
+      {% if g.user_id %}
+      <span>{{ g.username }}</span>
+      <a href="{{ url_for('notes.create_note') }}">Нова нотатка</a>
+
+      <form action="{{ url_for('auth.logout') }}" method="post" style="display:inline;">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <button type="submit">Вийти</button>
+      </form>
+
+      {% else %}
+      <a href="{{ url_for('auth.login') }}">Увійти</a>
+      <a href="{{ url_for('auth.register') }}">Реєстрація</a>
+      {% endif %}
+    </nav>
+  </header>
+
+  <main>
+    <p class="warning">
+      Локальний навчальний застосунок. Не використовуйте реальні дані.
+    </p>
+
+    {% for message in get_flashed_messages() %}
+    <p class="flash">{{ message }}</p>
+    {% endfor %}
+
+    {% block content %}{% endblock %}
+  </main>
+</body>
+
+</html>

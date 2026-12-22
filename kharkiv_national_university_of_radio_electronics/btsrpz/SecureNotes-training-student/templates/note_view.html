@@ -1,0 +1,57 @@
+{% extends 'base.html' %}
+{% block title %}{{ note['title'] }} — SecureNotes{% endblock %}
+
+{% block content %}
+<article class="card">
+
+    <p class="meta">Нотатка № {{ note['id'] }}</p>
+    <h1>{{ note['title'] }}</h1>
+
+    <div class="note-content">{{ note['content'] }}</div>
+
+    {% if is_owner %}
+
+    <p>
+        <a href="{{ url_for('notes.edit_note', note_id=note['id']) }}">
+            Редагувати
+        </a>
+    </p>
+
+    <hr>
+
+    <h2>Керування доступом</h2>
+
+    <form class="inline-form" action="{{ url_for('notes.share_note', note_id=note['id']) }}" method="post">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+
+        <label>
+            Надати доступ користувачу
+            <input name="username" required>
+        </label>
+
+        <button type="submit">Надати</button>
+    </form>
+
+    <form class="inline-form" action="{{ url_for('notes.revoke_access', note_id=note['id']) }}" method="post">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+
+        <label>
+            Відкликати доступ у користувача
+            <input name="username" required>
+        </label>
+
+        <button type="submit">Відкликати</button>
+    </form>
+
+    <hr>
+
+    <form action="{{ url_for('notes.delete_note', note_id=note['id']) }}" method="post">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+
+        <button type="submit">Видалити нотатку</button>
+    </form>
+
+    {% endif %}
+
+</article>
+{% endblock %}

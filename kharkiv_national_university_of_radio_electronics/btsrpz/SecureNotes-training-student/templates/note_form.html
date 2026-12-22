@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+
+{% block title %}
+{% if note %}Редагування{% else %}Нова нотатка{% endif %} — SecureNotes
+{% endblock %}
+
+{% block content %}
+<section class="card">
+    <h1>
+        {% if note %}Редагування нотатки{% else %}Нова нотатка{% endif %}
+    </h1>
+
+    <form method="post">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+
+        <label>
+            Назва
+            <input name="title" value="{{ note['title'] if note else '' }}" maxlength="120" required>
+        </label>
+
+        <label>
+            Текст
+            <textarea name="content" rows="10" required>{{ note['content'] if note else '' }}</textarea>
+        </label>
+
+        <button type="submit">Зберегти</button>
+    </form>
+</section>
+{% endblock %}

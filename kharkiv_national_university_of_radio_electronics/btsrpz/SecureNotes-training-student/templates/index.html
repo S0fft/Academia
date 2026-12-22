@@ -1,0 +1,4 @@
+{% extends 'base.html' %}
+{% block content %}
+<section class="card"><h1>Нотатки</h1><table><thead><tr><th>ID</th><th>Назва</th><th>Власник</th><th></th></tr></thead><tbody>{% for note in notes %}<tr><td>{{ note['id'] }}</td><td>{{ note['title'] }}</td><td>{{ note['owner_name'] }}</td><td><a href="{{ url_for('notes.view_note', note_id=note['id']) }}">Відкрити</a></td></tr>{% else %}<tr><td colspan="4">Нотаток поки немає.</td></tr>{% endfor %}</tbody></table></section>
+{% endblock %}
