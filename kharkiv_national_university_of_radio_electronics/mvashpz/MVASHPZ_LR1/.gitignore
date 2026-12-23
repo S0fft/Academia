@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+data/
+results/final_results.csv
+get_country_by_IP/
+parse_phishtank/
+parse_whois/
+tls_cert/
+top500/
+*.zip
+*.rar
+*.mmdb
+*.tar.gz
