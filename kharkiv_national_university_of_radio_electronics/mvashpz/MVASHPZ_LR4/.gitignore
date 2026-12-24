@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.env.*
+data/
+results/*
+!results/2222.jpg
+*.zip
+*.rar
