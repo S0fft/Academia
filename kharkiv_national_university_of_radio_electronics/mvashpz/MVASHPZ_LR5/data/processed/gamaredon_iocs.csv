@@ -1,0 +1,127 @@
+﻿Attack / Operation / Campaign,Year of attack,IoC Class,IoC Type,IoC Subtype,Indicator,Source of info,Added by,First seen,Context,Date basis,Actor
+,2023,Host,File,File hash SHA1,0879644944178645498e20eb4f59f2a8f128255d,https://github.com/eset/malware-ioc/tree/master/gamaredon,,,PowerShell/Pterodo.GA - Downloader of PteroBleed.,Report period and tool context,Gamaredon
+,2023,Host,File,File hash SHA1,b50f10bbdb49be6d868b09f3e1dd6c78d58d8e89,https://github.com/eset/malware-ioc/tree/master/gamaredon,,,PowerShell/Pterodo.FR - PteroBleed - steals the IndexedDB database from various browsers.,Report period and tool context,Gamaredon
+,2023,Network,Domain,,absorbeni[.]ru,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2023-05-09,N/A,First seen,Gamaredon
+,2023,Network,Domain,,amasiyagi[.]ru,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2023-02-07,N/A,First seen,Gamaredon
+,2023,Network,Domain,,consentesto[.]ru,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2023-10-23,N/A,First seen,Gamaredon
+,2023,Network,Domain,,dfgqdsd[.]ru,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2023-11-09,N/A,First seen,Gamaredon
+,2023,Network,Domain,,fritopa[.]ru,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2023-09-30,N/A,First seen,Gamaredon
+,2023,Network,Domain,,havxcq[.]ru,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2023-08-30,N/A,First seen,Gamaredon
+,2023,Network,Domain,,lokalut[.]ru,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2023-10-09,N/A,First seen,Gamaredon
+,2023,Network,Domain,,loturam[.]ru,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2023-12-04,N/A,First seen,Gamaredon
+,2023,Network,Domain,,marginisbi[.]ru,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2023-07-11,N/A,First seen,Gamaredon
+,2023,Network,Domain,,nikortal[.]ru,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2023-12-06,N/A,First seen,Gamaredon
+,2023,Network,Domain,,nododru[.]ru,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2023-12-20,N/A,First seen,Gamaredon
+,2023,Network,Domain,,opela[.]ru,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2023-07-10,N/A,First seen,Gamaredon
+,2023,Network,Domain,,rieturc[.]ru,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2023-06-20,N/A,First seen,Gamaredon
+,2023,Network,Domain,,statuesque[.]ru,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2023-09-25,N/A,First seen,Gamaredon
+,2023,Network,Domain,,tolofa[.]ru,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2023-08-04,N/A,First seen,Gamaredon
+,2023,Network,Domain,,www.toorisugita[.]ru,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2023-11-02,N/A,First seen,Gamaredon
+,2023,Network,Domain,,youdad[.]ru,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2023-11-27,N/A,First seen,Gamaredon
+,2023,Network,IP address,,141.98.233[.]17,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2023-08-17,GLOBAL CONNECTIVITY SOLUTIONS LLP,First seen,Gamaredon
+,2023,Network,IP address,,143.198.160[.]45,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2023-10-16,"DigitalOcean, LLC",First seen,Gamaredon
+,2023,Network,IP address,,144.126.218[.]218,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2023-09-20,"DigitalOcean, LLC",First seen,Gamaredon
+,2023,Network,IP address,,159.203.14[.]8,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2023-09-07,"DigitalOcean, LLC",First seen,Gamaredon
+,2023,Network,IP address,,159.223.152[.]63,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2023-07-10,"DigitalOcean, LLC",First seen,Gamaredon
+,2023,Network,IP address,,161.35.106[.]28,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2023-09-18,"DigitalOcean, LLC",First seen,Gamaredon
+,2023,Network,IP address,,164.92.115[.]188,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2023-08-30,"DigitalOcean, LLC",First seen,Gamaredon
+,2023,Network,IP address,,165.227.208[.]207,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2023-09-30,"DigitalOcean, LLC",First seen,Gamaredon
+,2023,Network,IP address,,167.172.139[.]39,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2023-10-23,"DigitalOcean, LLC",First seen,Gamaredon
+,2023,Network,IP address,,185.163.45[.]5,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2023-06-12,MivoCloud SRL,First seen,Gamaredon
+,2023,Network,IP address,,185.163.47[.]177,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2023-11-01,"MivoCloud Administrator, ORG-MS569-RIPE",First seen,Gamaredon
+,2023,Network,IP address,,185.225.19[.]16,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2023-08-18,MivoCloud SRL,First seen,Gamaredon
+,2023,Network,IP address,,188.166.247[.]34,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2023-06-21,"DigitalOcean, LLC",First seen,Gamaredon
+,2023,Network,IP address,,194.180.191[.]30,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2023-06-30,"MivoCloud Administrator, ORG-MS569-RIPE",First seen,Gamaredon
+,2023,Network,IP address,,195.133.88[.]128,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2023-09-29,GLOBAL CONNECTIVITY SOLUTIONS LLP,First seen,Gamaredon
+,2023,Network,IP address,,209.97.165[.]187,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2023-08-18,"DigitalOcean, LLC",First seen,Gamaredon
+,2023,Network,IP address,,212.18.104[.]56,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2023-08-04,GLOBAL CONNECTIVITY SOLUTIONS LLP,First seen,Gamaredon
+,2023,Network,IP address,,46.29.234[.]46,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2023-09-18,GLOBAL CONNECTIVITY SOLUTIONS LLP,First seen,Gamaredon
+,2023,Network,IP address,,5.181.156[.]109,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2023-06-21,MivoCloud SRL,First seen,Gamaredon
+,2023,Network,IP address,,5.252.178[.]140,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2023-08-16,MivoCloud SRL,First seen,Gamaredon
+,2023,Network,IP address,,62.133.62[.]73,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2023-12-20,Evgenii M.,First seen,Gamaredon
+,2023,Network,IP address,,67.205.160[.]237,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2023-04-11,"DigitalOcean, LLC",First seen,Gamaredon
+,2023,Network,IP address,,68.183.2[.]92,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2023-11-02,"DigitalOcean, LLC",First seen,Gamaredon
+,2023,Network,IP address,,80.90.181[.]107,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2023-05-22,TimeWeb Ltd.,First seen,Gamaredon
+,2023,Network,IP address,,89.185.84[.]204,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2023-09-06,GLOBAL CONNECTIVITY SOLUTIONS LLP,First seen,Gamaredon
+,2023,Network,IP address,,89.19.209[.]154,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2023-10-02,TimeWeb Ltd.,First seen,Gamaredon
+,2023,Network,IP address,,89.23.107[.]188,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2023-08-11,GLOBAL CONNECTIVITY SOLUTIONS LLP,First seen,Gamaredon
+,2023,Network,IP address,,91.200.148[.]232,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2023-08-24,TimeWeb Ltd.,First seen,Gamaredon
+,2024,Host,File,File hash SHA1,0bcc1a6f5f100153793f79c3e2eb1eae5486e230,https://github.com/eset/malware-ioc/tree/master/gamaredon,,,PowerShell/Pterodo.LM - PteroPSDoor version 7211.,Report period and tool context,Gamaredon
+,2024,Host,File,File hash SHA1,0dbe44bf9ec6a9d032897af64c5c87a055ffa945,https://github.com/eset/malware-ioc/tree/master/gamaredon,,,PowerShell/Pterodo.MO - PteroSig - steals the database that belongs to the Signal Desktop application.,Report period and tool context,Gamaredon
+,2024,Host,File,File hash SHA1,118c274802985b9202ab32958126205b74570af3,https://github.com/eset/malware-ioc/tree/master/gamaredon,,,PowerShell/Pterodo.LE - PteroPSDoor version 7209.,Report period and tool context,Gamaredon
+,2024,Host,File,File hash SHA1,17871aa1eadbebe852b4673e575538b76476f83a,https://github.com/eset/malware-ioc/tree/master/gamaredon,,,PowerShell/Agent.BID - PteroDespair - gathers various information about previously deployed malware.,Report period and tool context,Gamaredon
+,2024,Host,File,File hash SHA1,19c907d3eeebcc1b267c94c8ad8bce774e2661f9,https://github.com/eset/malware-ioc/tree/master/gamaredon,,,PowerShell/Agent.BTY - PteroPSDoor version 7210.,Report period and tool context,Gamaredon
+,2024,Host,File,File hash SHA1,1b05753a90fde7ec9779730cd37dd2a0774b80f3,https://github.com/eset/malware-ioc/tree/master/gamaredon,,,PowerShell/Pterodo.NW - PteroBox - a file stealer that exfiltrates files to Dropbox.,Report period and tool context,Gamaredon
+,2024,Host,File,File hash SHA1,1ec6ed58048d00e44fc8d1e524dc3c8e4f9d8ad4,https://github.com/eset/malware-ioc/tree/master/gamaredon,,,VBS/Pterodo.BKG - PteroVDoor version 2000.,Report period and tool context,Gamaredon
+,2024,Host,File,File hash SHA1,1f0516e1fe34a73504874a99b86a59832da00632,https://github.com/eset/malware-ioc/tree/master/gamaredon,,,PowerShell/Pterodo.DX - PteroPSLoad - PowerShell downloader.,Report period and tool context,Gamaredon
+,2024,Host,File,File hash SHA1,27a9c300da75fd2abf5ee4df483774ffe1bdcad3,https://github.com/eset/malware-ioc/tree/master/gamaredon,,,PowerShell/Pterodo.MD - PteroGraphin - a sophisticated persistent downloader.,Report period and tool context,Gamaredon
+,2024,Host,File,File hash SHA1,28faa30013bcaac38b577ffa17380f6f23fb5e82,https://github.com/eset/malware-ioc/tree/master/gamaredon,,,VBS/Pterodo.API - PteroVDoor version 6004.,Report period and tool context,Gamaredon
+,2024,Host,File,File hash SHA1,36ba1ac53917d50d91b1dc55c53f43304c5d0755,https://github.com/eset/malware-ioc/tree/master/gamaredon,,,VBS/Pterodo.AQT - PteroVDoor version 6000.,Report period and tool context,Gamaredon
+,2024,Host,File,File hash SHA1,4115b036740ef7324f2de186ed16345059f7589d,https://github.com/eset/malware-ioc/tree/master/gamaredon,,,PowerShell/Pterodo.KI - PteroPSDoor version 7208.,Report period and tool context,Gamaredon
+,2024,Host,File,File hash SHA1,44be86ca88aa327044afa4934045d233d35257c5,https://github.com/eset/malware-ioc/tree/master/gamaredon,,,VBS/Pterodo.BJX - VBScript version of PteroLNK - USB and network drive weaponizer.,Report period and tool context,Gamaredon
+,2024,Host,File,File hash SHA1,566e79ee47cdb155ce52397f21f8acea35dcd422,https://github.com/eset/malware-ioc/tree/master/gamaredon,,,VBS/Pterodo.BKJ - PteroVDoor version 5000.,Report period and tool context,Gamaredon
+,2024,Host,File,File hash SHA1,617b8447848a10680f9e062bf4bb4bd96f159597,https://github.com/eset/malware-ioc/tree/master/gamaredon,,,VBS/Pterodo.AQT - PteroVDoor version 6015.,Report period and tool context,Gamaredon
+,2024,Host,File,File hash SHA1,61991a8b1d4b9fcc9b741cc7db5836a00f239e17,https://github.com/eset/malware-ioc/tree/master/gamaredon,,,PowerShell/Pterodo.KZ - PteroScout - gathers and exfiltrates various information about the compromised system.,Report period and tool context,Gamaredon
+,2024,Host,File,File hash SHA1,629b29c879685f2d0a78c12a459c6c1a856f76ab,https://github.com/eset/malware-ioc/tree/master/gamaredon,,,VBS/Pterodo.ALG - PteroVDoor version 6006.,Report period and tool context,Gamaredon
+,2024,Host,File,File hash SHA1,6c06d7f92f3f34c5d8a5e74b7dc04b8720749c39,https://github.com/eset/malware-ioc/tree/master/gamaredon,,,VBS/Pterodo.SN - PteroTickle - Tcl scripts weaponizer.,Report period and tool context,Gamaredon
+,2024,Host,File,File hash SHA1,7f8b8e7d927ddc434897922d4cb6fa52d3c6d990,https://github.com/eset/malware-ioc/tree/master/gamaredon,,,PowerShell/Pterodo.MT - PteroPSDoor version 1000.,Report period and tool context,Gamaredon
+,2024,Host,File,File hash SHA1,88233d3cb06db2cab05877d6804c6a3b77304491,https://github.com/eset/malware-ioc/tree/master/gamaredon,,,PowerShell/Pterodo.LS - LNK file from spearphishing campaign targeting Ukraine.,Report period and tool context,Gamaredon
+,2024,Host,File,File hash SHA1,889a9f15f01e5bd055d9301b56ac2dfa02c3d5d2,https://github.com/eset/malware-ioc/tree/master/gamaredon,,,PowerShell/Pterodo.GS - PteroPSDoor version 7000.,Report period and tool context,Gamaredon
+,2024,Host,File,File hash SHA1,9865e24d8133d46bb86e4a09fb8cda4c70195e50,https://github.com/eset/malware-ioc/tree/master/gamaredon,,,VBS/Pterodo.BKD - PteroWLoad - a persistent downloader that abuses WinRAR external viewer settings.,Report period and tool context,Gamaredon
+,2024,Host,File,File hash SHA1,a474034bdc9eb6b97eb7616c2ac21ddaa0ece153,https://github.com/eset/malware-ioc/tree/master/gamaredon,,,VBS/Pterodo.BEE - HTA file from spearphishing campaign targeting Ukraine.,Report period and tool context,Gamaredon
+,2024,Host,File,File hash SHA1,a6d17e90ff922bbb26347e68de0fde36ae198b79,https://github.com/eset/malware-ioc/tree/master/gamaredon,,,PowerShell/Pterodo.OW - PowerShell version of PteroLNK - USB drive weaponizer.,Report period and tool context,Gamaredon
+,2024,Host,File,File hash SHA1,a7ded2ef728cd1de31ad7f017f46a984b6309364,https://github.com/eset/malware-ioc/tree/master/gamaredon,,,VBS/Pterodo.AQT - PteroVDoor version 6016.,Report period and tool context,Gamaredon
+,2024,Host,File,File hash SHA1,a7e90e152a3dd927a6d99fd071aa1d7b087de917,https://github.com/eset/malware-ioc/tree/master/gamaredon,,,VBS/Pterodo.ALG - PteroVDoor version 6007.,Report period and tool context,Gamaredon
+,2024,Host,File,File hash SHA1,b38a26aee38ff137e4b12363fb08a31a0fdd686c,https://github.com/eset/malware-ioc/tree/master/gamaredon,,,VBS/Pterodo.BEE - HTA file from spearphishing campaign targeting Ukraine.,Report period and tool context,Gamaredon
+,2024,Host,File,File hash SHA1,bd18e07786bbb19934aa96bce778a4a5ba5ded88,https://github.com/eset/malware-ioc/tree/master/gamaredon,,,VBS/Pterodo.ALG - PteroVDoor version 6014.,Report period and tool context,Gamaredon
+,2024,Host,File,File hash SHA1,cfae5b81dd0d351555afa3990b3a9e873494a616,https://github.com/eset/malware-ioc/tree/master/gamaredon,,,VBS/Pterodo.BFC - PteroStew - a VBScript general-purpose downloader.,Report period and tool context,Gamaredon
+,2024,Host,File,File hash SHA1,db05975a33f39915797f1bfd127fca3e643c2841,https://github.com/eset/malware-ioc/tree/master/gamaredon,,,VBS/Pterodo.ALU - PteroVDoor version 6005.,Report period and tool context,Gamaredon
+,2024,Host,File,File hash SHA1,e608d1b4da5b2d995847ce3f3230ee287a26b95e,https://github.com/eset/malware-ioc/tree/master/gamaredon,,,VBS/Pterodo.BKN - VBScript version of PteroLNK - USB drive weaponizer.,Report period and tool context,Gamaredon
+,2024,Host,File,File hash SHA1,e97f41acdb0215256de4d2d5a796a38181eaf282,https://github.com/eset/malware-ioc/tree/master/gamaredon,,,VBS/Pterodo.AUC - VBScript payload promoting Russian propaganda.,Report period and tool context,Gamaredon
+,2024,Host,File,File hash SHA1,eead8182c395f8800a887d9c56c89cb0abea3e99,https://github.com/eset/malware-ioc/tree/master/gamaredon,,,PowerShell/Pterodo.BQ - PowerShell downloader similar to PteroPSLoad downloaded as the last stage of the spearphishing campaign.,Report period and tool context,Gamaredon
+,2024,Host,File,File hash SHA1,fd6052d15a1f8599cea1732dfd18e5061be23a25,https://github.com/eset/malware-ioc/tree/master/gamaredon,,,VBS/Pterodo.YO - VBScript template for generating obfuscated VBScripts.,Report period and tool context,Gamaredon
+,2024,Network,Domain,,andbien[.]ru,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2024-12-23,N/A,First seen,Gamaredon
+,2024,Network,Domain,,ashley-characters-societies-freely.trycloudflare[.]com,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2024-10-03,N/A,First seen,Gamaredon
+,2024,Network,Domain,,deny-webshots-hudson-verbal.trycloudflare[.]com,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2024-08-13,N/A,First seen,Gamaredon
+,2024,Network,Domain,,drums-hobbies-geological-signatures.trycloudflare[.]com,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2024-11-18,N/A,First seen,Gamaredon
+,2024,Network,Domain,,incorporate-two-knowing-inside.trycloudflare[.]com,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2024-12-27,N/A,First seen,Gamaredon
+,2024,Network,Domain,,iraiz[.]ru,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2024-12-27,N/A,First seen,Gamaredon
+,2024,Network,Domain,,kinda-grows-reaches-crimes.trycloudflare[.]com,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2024-12-27,N/A,First seen,Gamaredon
+,2024,Network,Domain,,litanq[.]ru,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2024-12-30,N/A,First seen,Gamaredon
+,2024,Network,Domain,,loguna[.]ru,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2024-12-31,N/A,First seen,Gamaredon
+,2024,Network,Domain,,lucystew[.]ru,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2024-12-27,N/A,First seen,Gamaredon
+,2024,Network,Domain,,niagara-silent-exterior-talent.trycloudflare[.]com,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2024-07-24,N/A,First seen,Gamaredon
+,2024,Network,Domain,,noraspdan[.]ru,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2024-12-31,N/A,First seen,Gamaredon
+,2024,Network,Domain,,ordering-ratings-motor-soldier.trycloudflare[.]com,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2024-12-23,N/A,First seen,Gamaredon
+,2024,Network,Domain,,sao-yield-are-domestic.trycloudflare[.]com,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2024-11-15,N/A,First seen,Gamaredon
+,2024,Network,Domain,,sub-nursery-foo-governing.trycloudflare[.]com,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2024-12-29,N/A,First seen,Gamaredon
+,2024,Network,Domain,,tienes[.]ru,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2024-12-27,N/A,First seen,Gamaredon
+,2024,Network,Domain,,wasic[.]ru,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2024-03-19,N/A,First seen,Gamaredon
+,2024,Network,Domain,,workbookee[.]ru,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2024-11-28,N/A,First seen,Gamaredon
+,2024,Network,Domain,,www.phlovel[.]ru,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2024-12-31,N/A,First seen,Gamaredon
+,2024,Network,Domain,,www.sheepster[.]ru,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2024-04-20,N/A,First seen,Gamaredon
+,2024,Network,IP address,,134.122.109[.]104,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2024-06-28,"DigitalOcean, LLC",First seen,Gamaredon
+,2024,Network,IP address,,137.184.116[.]179,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2024-08-08,"DigitalOcean, LLC",First seen,Gamaredon
+,2024,Network,IP address,,138.68.161[.]53,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2024-07-10,"DigitalOcean, LLC",First seen,Gamaredon
+,2024,Network,IP address,,139.59.85[.]26,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2024-12-31,"DigitalOcean, LLC",First seen,Gamaredon
+,2024,Network,IP address,,143.110.168[.]51,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2024-06-18,"DigitalOcean, LLC",First seen,Gamaredon
+,2024,Network,IP address,,143.198.216[.]105,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2024-05-03,"DigitalOcean, LLC",First seen,Gamaredon
+,2024,Network,IP address,,143.244.134[.]188,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2024-07-15,"DigitalOcean, LLC",First seen,Gamaredon
+,2024,Network,IP address,,146.190.74[.]132,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2024-06-28,"DigitalOcean, LLC",First seen,Gamaredon
+,2024,Network,IP address,,157.230.108[.]94,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2024-06-28,"DigitalOcean, LLC",First seen,Gamaredon
+,2024,Network,IP address,,157.230.94[.]134,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2024-06-28,"DigitalOcean, LLC",First seen,Gamaredon
+,2024,Network,IP address,,157.245.201[.]196,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2024-07-15,"DigitalOcean, LLC",First seen,Gamaredon
+,2024,Network,IP address,,159.203.21[.]16,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2024-06-19,"DigitalOcean, LLC",First seen,Gamaredon
+,2024,Network,IP address,,159.223.226[.]57,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2024-05-03,"DigitalOcean, LLC",First seen,Gamaredon
+,2024,Network,IP address,,161.35.185[.]146,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2024-08-08,"DigitalOcean, LLC",First seen,Gamaredon
+,2024,Network,IP address,,164.90.210[.]128,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2024-11-28,"DigitalOcean, LLC",First seen,Gamaredon
+,2024,Network,IP address,,165.22.120[.]122,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2024-04-20,"DigitalOcean, LLC",First seen,Gamaredon
+,2024,Network,IP address,,165.232.136[.]224,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2024-06-18,"DigitalOcean, LLC",First seen,Gamaredon
+,2024,Network,IP address,,167.172.74[.]200,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2024-11-28,"DigitalOcean, LLC",First seen,Gamaredon
+,2024,Network,IP address,,167.99.127[.]118,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2024-02-20,"DigitalOcean, LLC",First seen,Gamaredon
+,2024,Network,IP address,,178.128.215[.]84,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2024-07-15,"DigitalOcean, LLC",First seen,Gamaredon
+,2024,Network,IP address,,209.38.97[.]36,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2024-07-30,"DigitalOcean, LLC",First seen,Gamaredon
+,2024,Network,IP address,,213.182.204[.]71,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2024-09-05,Baxet Group Inc.,First seen,Gamaredon
+,2024,Network,IP address,,38.54.12[.]3,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2024-01-31,KaopuCloud-DE,First seen,Gamaredon
+,2024,Network,IP address,,64.227.139[.]249,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2024-12-27,"DigitalOcean, LLC",First seen,Gamaredon
+,2024,Network,IP address,,64.227.172[.]243,https://github.com/eset/malware-ioc/tree/master/gamaredon,,2024-07-15,"DigitalOcean, LLC",First seen,Gamaredon
