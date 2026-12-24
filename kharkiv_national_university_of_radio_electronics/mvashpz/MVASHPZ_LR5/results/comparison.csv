@@ -1,0 +1,8 @@
+Model,Total,Correct,Incorrect,Accuracy (%)
+KNN,126,25,101,19.84
+Decision Tree,126,25,101,19.84
+Random Forest,126,25,101,19.84
+SVC,126,0,126,0.0
+XGBoost,126,28,98,22.22
+Gaussian NB,126,28,98,22.22
+ChatGPT,126,82,44,65.08

@@ -1,0 +1,7 @@
+Actor,KNN,Decision Tree,Random Forest,SVC,XGBoost,Gaussian NB,ChatGPT
+APT28,45,45,42,36,36,44,0
+APT29,9,11,11,0,9,5,35
+Gamaredon,25,25,25,0,28,28,82
+GhostWriter,12,12,15,37,12,14,9
+InvisiMole,0,2,1,0,1,29,0
+Sandworm,35,31,32,53,40,6,0

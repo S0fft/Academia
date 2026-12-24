@@ -1,0 +1,127 @@
+ID,Year of attack,IoC Class,IoC Type,Actor,KNN,Decision Tree,Random Forest,SVC,XGBoost,Gaussian NB,ChatGPT
+TEST001,2023,Network,Domain,Gamaredon,Gamaredon,Gamaredon,Gamaredon,GhostWriter,Gamaredon,Gamaredon,Gamaredon
+TEST002,2024,Network,IP address,Gamaredon,Sandworm,Sandworm,Sandworm,Sandworm,Sandworm,InvisiMole,APT29
+TEST003,2024,Host,File,Gamaredon,APT28,APT28,APT28,APT28,APT28,APT28,Gamaredon
+TEST004,2024,Host,File,Gamaredon,APT28,APT28,APT28,APT28,APT28,APT28,Gamaredon
+TEST005,2024,Host,File,Gamaredon,APT28,APT28,APT28,APT28,APT28,APT28,Gamaredon
+TEST006,2024,Host,File,Gamaredon,APT28,APT28,APT28,APT28,APT28,APT28,Gamaredon
+TEST007,2024,Host,File,Gamaredon,APT28,APT28,APT28,APT28,APT28,APT28,Gamaredon
+TEST008,2024,Host,File,Gamaredon,APT28,APT28,APT28,APT28,APT28,APT28,Gamaredon
+TEST009,2024,Network,Domain,Gamaredon,Gamaredon,Gamaredon,Gamaredon,GhostWriter,Gamaredon,Gamaredon,Gamaredon
+TEST010,2023,Network,IP address,Gamaredon,Sandworm,Sandworm,Sandworm,Sandworm,Sandworm,InvisiMole,APT29
+TEST011,2024,Network,Domain,Gamaredon,GhostWriter,GhostWriter,GhostWriter,GhostWriter,GhostWriter,GhostWriter,GhostWriter
+TEST012,2024,Host,File,Gamaredon,APT28,APT28,APT28,APT28,APT28,APT28,Gamaredon
+TEST013,2023,Network,IP address,Gamaredon,Sandworm,Sandworm,Sandworm,Sandworm,Sandworm,Sandworm,Gamaredon
+TEST014,2024,Host,File,Gamaredon,APT28,APT28,APT28,APT28,APT28,APT28,Gamaredon
+TEST015,2023,Network,Domain,Gamaredon,Gamaredon,Gamaredon,Gamaredon,GhostWriter,Gamaredon,Gamaredon,Gamaredon
+TEST016,2023,Network,Domain,Gamaredon,Gamaredon,Gamaredon,Gamaredon,GhostWriter,Gamaredon,Gamaredon,Gamaredon
+TEST017,2024,Network,IP address,Gamaredon,Sandworm,Sandworm,Sandworm,Sandworm,Sandworm,InvisiMole,APT29
+TEST018,2024,Network,IP address,Gamaredon,Sandworm,Sandworm,Sandworm,Sandworm,Sandworm,InvisiMole,APT29
+TEST019,2023,Network,IP address,Gamaredon,APT28,APT28,APT28,Sandworm,Sandworm,APT28,APT29
+TEST020,2023,Network,IP address,Gamaredon,Sandworm,Sandworm,Sandworm,Sandworm,Sandworm,Sandworm,Gamaredon
+TEST021,2024,Host,File,Gamaredon,APT28,APT28,APT28,APT28,APT28,APT28,Gamaredon
+TEST022,2024,Network,IP address,Gamaredon,APT29,APT29,APT29,Sandworm,APT29,GhostWriter,APT29
+TEST023,2023,Network,IP address,Gamaredon,Sandworm,Sandworm,Sandworm,Sandworm,Sandworm,APT28,Gamaredon
+TEST024,2024,Network,Domain,Gamaredon,GhostWriter,GhostWriter,GhostWriter,GhostWriter,GhostWriter,Gamaredon,Gamaredon
+TEST025,2024,Host,File,Gamaredon,APT28,APT28,APT28,APT28,APT28,APT28,Gamaredon
+TEST026,2023,Network,IP address,Gamaredon,Sandworm,Sandworm,Sandworm,Sandworm,Sandworm,InvisiMole,APT29
+TEST027,2024,Host,File,Gamaredon,APT28,APT28,APT28,APT28,APT28,APT28,Gamaredon
+TEST028,2024,Network,Domain,Gamaredon,Gamaredon,Gamaredon,Gamaredon,GhostWriter,Gamaredon,Gamaredon,Gamaredon
+TEST029,2023,Host,File,Gamaredon,APT28,APT28,APT28,APT28,APT28,APT28,Gamaredon
+TEST030,2024,Network,Domain,Gamaredon,GhostWriter,GhostWriter,GhostWriter,GhostWriter,GhostWriter,Gamaredon,Gamaredon
+TEST031,2024,Host,File,Gamaredon,APT28,APT28,APT28,APT28,APT28,APT28,Gamaredon
+TEST032,2023,Network,IP address,Gamaredon,Sandworm,APT29,APT29,Sandworm,APT29,APT28,APT29
+TEST033,2024,Network,IP address,Gamaredon,Sandworm,Sandworm,Sandworm,Sandworm,Sandworm,InvisiMole,APT29
+TEST034,2023,Network,Domain,Gamaredon,Gamaredon,Gamaredon,Gamaredon,GhostWriter,Gamaredon,Gamaredon,Gamaredon
+TEST035,2024,Network,Domain,Gamaredon,Gamaredon,Gamaredon,Gamaredon,GhostWriter,Gamaredon,Gamaredon,Gamaredon
+TEST036,2024,Host,File,Gamaredon,APT28,APT28,APT28,APT28,APT28,APT28,Gamaredon
+TEST037,2024,Host,File,Gamaredon,APT28,APT28,APT28,APT28,APT28,APT28,Gamaredon
+TEST038,2024,Network,Domain,Gamaredon,GhostWriter,GhostWriter,GhostWriter,GhostWriter,GhostWriter,GhostWriter,GhostWriter
+TEST039,2023,Network,IP address,Gamaredon,Sandworm,Sandworm,Sandworm,Sandworm,Sandworm,InvisiMole,APT29
+TEST040,2024,Network,IP address,Gamaredon,Sandworm,Sandworm,Sandworm,Sandworm,Sandworm,InvisiMole,APT29
+TEST041,2023,Network,IP address,Gamaredon,Sandworm,Sandworm,Sandworm,Sandworm,Sandworm,InvisiMole,APT29
+TEST042,2024,Network,IP address,Gamaredon,APT28,APT28,APT28,Sandworm,Sandworm,APT28,APT29
+TEST043,2024,Host,File,Gamaredon,APT28,APT28,APT28,APT28,APT28,APT28,Gamaredon
+TEST044,2024,Network,Domain,Gamaredon,GhostWriter,GhostWriter,GhostWriter,GhostWriter,GhostWriter,GhostWriter,GhostWriter
+TEST045,2024,Network,Domain,Gamaredon,GhostWriter,GhostWriter,GhostWriter,GhostWriter,GhostWriter,GhostWriter,GhostWriter
+TEST046,2024,Network,Domain,Gamaredon,GhostWriter,GhostWriter,GhostWriter,GhostWriter,GhostWriter,GhostWriter,GhostWriter
+TEST047,2023,Network,Domain,Gamaredon,Gamaredon,Gamaredon,Gamaredon,GhostWriter,Gamaredon,Gamaredon,Gamaredon
+TEST048,2023,Network,Domain,Gamaredon,Gamaredon,Gamaredon,Gamaredon,GhostWriter,Gamaredon,Gamaredon,Gamaredon
+TEST049,2024,Host,File,Gamaredon,APT28,APT28,APT28,APT28,APT28,APT28,Gamaredon
+TEST050,2024,Host,File,Gamaredon,APT28,APT28,APT28,APT28,APT28,APT28,Gamaredon
+TEST051,2023,Network,IP address,Gamaredon,APT29,APT29,APT29,Sandworm,APT29,APT29,APT29
+TEST052,2023,Network,Domain,Gamaredon,Gamaredon,Gamaredon,Gamaredon,GhostWriter,Gamaredon,Gamaredon,Gamaredon
+TEST053,2024,Network,IP address,Gamaredon,APT29,InvisiMole,Sandworm,Sandworm,Sandworm,InvisiMole,Gamaredon
+TEST054,2023,Network,IP address,Gamaredon,APT29,APT29,APT29,Sandworm,APT29,InvisiMole,Gamaredon
+TEST055,2024,Host,File,Gamaredon,APT28,APT28,APT28,APT28,APT28,APT28,Gamaredon
+TEST056,2024,Network,IP address,Gamaredon,APT28,APT28,APT28,Sandworm,Sandworm,APT28,APT29
+TEST057,2024,Network,IP address,Gamaredon,Sandworm,Sandworm,Sandworm,Sandworm,Sandworm,InvisiMole,APT29
+TEST058,2024,Network,Domain,Gamaredon,Gamaredon,Gamaredon,Gamaredon,GhostWriter,Gamaredon,Gamaredon,Gamaredon
+TEST059,2024,Network,Domain,Gamaredon,Gamaredon,Gamaredon,Gamaredon,GhostWriter,Gamaredon,Gamaredon,Gamaredon
+TEST060,2024,Network,Domain,Gamaredon,Gamaredon,Gamaredon,Gamaredon,GhostWriter,Gamaredon,Gamaredon,Gamaredon
+TEST061,2024,Network,IP address,Gamaredon,Sandworm,Sandworm,Sandworm,Sandworm,Sandworm,Sandworm,APT29
+TEST062,2023,Network,Domain,Gamaredon,Gamaredon,Gamaredon,Gamaredon,GhostWriter,Gamaredon,Gamaredon,Gamaredon
+TEST063,2024,Host,File,Gamaredon,APT28,APT28,APT28,APT28,APT28,APT28,Gamaredon
+TEST064,2024,Network,IP address,Gamaredon,Sandworm,Sandworm,Sandworm,Sandworm,Sandworm,InvisiMole,APT29
+TEST065,2023,Network,Domain,Gamaredon,Gamaredon,Gamaredon,Gamaredon,GhostWriter,Gamaredon,Gamaredon,Gamaredon
+TEST066,2023,Network,IP address,Gamaredon,Sandworm,Sandworm,Sandworm,Sandworm,Sandworm,InvisiMole,Gamaredon
+TEST067,2024,Host,File,Gamaredon,APT28,APT28,APT28,APT28,APT28,APT28,Gamaredon
+TEST068,2023,Network,IP address,Gamaredon,APT29,InvisiMole,InvisiMole,Sandworm,InvisiMole,InvisiMole,Gamaredon
+TEST069,2024,Network,IP address,Gamaredon,APT28,APT28,APT28,Sandworm,Sandworm,APT28,APT29
+TEST070,2023,Network,IP address,Gamaredon,Sandworm,Sandworm,Sandworm,Sandworm,Sandworm,InvisiMole,APT29
+TEST071,2024,Host,File,Gamaredon,APT28,APT28,APT28,APT28,APT28,APT28,Gamaredon
+TEST072,2023,Network,Domain,Gamaredon,GhostWriter,GhostWriter,GhostWriter,GhostWriter,GhostWriter,Gamaredon,Gamaredon
+TEST073,2023,Network,IP address,Gamaredon,Sandworm,Sandworm,Sandworm,Sandworm,Sandworm,InvisiMole,APT29
+TEST074,2024,Network,IP address,Gamaredon,APT28,APT28,APT28,Sandworm,Sandworm,APT28,APT29
+TEST075,2024,Network,Domain,Gamaredon,GhostWriter,GhostWriter,GhostWriter,GhostWriter,GhostWriter,GhostWriter,GhostWriter
+TEST076,2023,Network,Domain,Gamaredon,Gamaredon,Gamaredon,Gamaredon,GhostWriter,Gamaredon,Gamaredon,Gamaredon
+TEST077,2024,Host,File,Gamaredon,APT28,APT28,APT28,APT28,APT28,APT28,Gamaredon
+TEST078,2024,Host,File,Gamaredon,APT28,APT28,APT28,APT28,APT28,APT28,Gamaredon
+TEST079,2024,Network,IP address,Gamaredon,APT29,APT29,APT29,Sandworm,APT29,APT29,APT29
+TEST080,2024,Network,Domain,Gamaredon,GhostWriter,GhostWriter,GhostWriter,GhostWriter,GhostWriter,GhostWriter,GhostWriter
+TEST081,2024,Host,File,Gamaredon,APT28,APT28,APT28,APT28,APT28,APT28,Gamaredon
+TEST082,2023,Network,IP address,Gamaredon,APT29,APT29,APT29,Sandworm,Sandworm,APT29,Gamaredon
+TEST083,2024,Host,File,Gamaredon,APT28,APT28,APT28,APT28,APT28,APT28,Gamaredon
+TEST084,2024,Network,IP address,Gamaredon,APT29,APT29,APT29,Sandworm,Sandworm,APT29,APT29
+TEST085,2023,Network,Domain,Gamaredon,Gamaredon,Gamaredon,Gamaredon,GhostWriter,Gamaredon,Gamaredon,Gamaredon
+TEST086,2024,Host,File,Gamaredon,APT28,APT28,APT28,APT28,APT28,APT28,Gamaredon
+TEST087,2024,Network,IP address,Gamaredon,Sandworm,Sandworm,Sandworm,Sandworm,Sandworm,InvisiMole,APT29
+TEST088,2024,Host,File,Gamaredon,APT28,APT28,APT28,APT28,APT28,APT28,Gamaredon
+TEST089,2024,Host,File,Gamaredon,APT28,APT28,APT28,APT28,APT28,APT28,Gamaredon
+TEST090,2024,Network,Domain,Gamaredon,Gamaredon,Gamaredon,Gamaredon,GhostWriter,Gamaredon,Gamaredon,Gamaredon
+TEST091,2024,Host,File,Gamaredon,APT28,APT28,APT28,APT28,APT28,APT28,Gamaredon
+TEST092,2024,Host,File,Gamaredon,APT28,APT28,APT28,APT28,APT28,APT28,Gamaredon
+TEST093,2023,Network,IP address,Gamaredon,Sandworm,Sandworm,Sandworm,Sandworm,Sandworm,Sandworm,Gamaredon
+TEST094,2023,Network,IP address,Gamaredon,Sandworm,APT29,APT29,Sandworm,APT29,InvisiMole,Gamaredon
+TEST095,2023,Network,IP address,Gamaredon,Sandworm,Sandworm,Sandworm,Sandworm,Sandworm,InvisiMole,APT29
+TEST096,2024,Network,IP address,Gamaredon,Sandworm,Sandworm,Sandworm,Sandworm,Sandworm,InvisiMole,APT29
+TEST097,2024,Network,IP address,Gamaredon,APT29,APT29,APT29,Sandworm,APT29,GhostWriter,APT29
+TEST098,2023,Network,IP address,Gamaredon,Sandworm,APT29,APT29,Sandworm,APT29,InvisiMole,Gamaredon
+TEST099,2023,Network,IP address,Gamaredon,APT28,APT28,GhostWriter,Sandworm,Gamaredon,GhostWriter,Gamaredon
+TEST100,2023,Network,IP address,Gamaredon,Sandworm,Sandworm,Sandworm,Sandworm,Sandworm,Sandworm,Gamaredon
+TEST101,2024,Host,File,Gamaredon,APT28,APT28,APT28,APT28,APT28,APT28,Gamaredon
+TEST102,2023,Network,IP address,Gamaredon,Sandworm,Sandworm,Sandworm,Sandworm,Sandworm,APT29,Gamaredon
+TEST103,2023,Network,IP address,Gamaredon,APT28,APT28,GhostWriter,Sandworm,Gamaredon,GhostWriter,Gamaredon
+TEST104,2024,Network,Domain,Gamaredon,Gamaredon,Gamaredon,Gamaredon,GhostWriter,Gamaredon,Gamaredon,Gamaredon
+TEST105,2024,Host,File,Gamaredon,APT28,APT28,APT28,APT28,APT28,APT28,Gamaredon
+TEST106,2023,Network,IP address,Gamaredon,APT28,APT28,GhostWriter,Sandworm,Gamaredon,GhostWriter,Gamaredon
+TEST107,2023,Network,Domain,Gamaredon,Gamaredon,Gamaredon,Gamaredon,GhostWriter,Gamaredon,Gamaredon,Gamaredon
+TEST108,2024,Network,IP address,Gamaredon,Sandworm,Sandworm,Sandworm,Sandworm,Sandworm,InvisiMole,APT29
+TEST109,2024,Host,File,Gamaredon,APT28,APT28,APT28,APT28,APT28,APT28,Gamaredon
+TEST110,2024,Network,Domain,Gamaredon,Gamaredon,Gamaredon,Gamaredon,GhostWriter,Gamaredon,Gamaredon,Gamaredon
+TEST111,2024,Network,IP address,Gamaredon,APT28,APT28,APT28,Sandworm,Sandworm,APT28,APT29
+TEST112,2023,Network,Domain,Gamaredon,Gamaredon,Gamaredon,Gamaredon,GhostWriter,Gamaredon,Gamaredon,Gamaredon
+TEST113,2024,Network,Domain,Gamaredon,GhostWriter,GhostWriter,GhostWriter,GhostWriter,GhostWriter,GhostWriter,GhostWriter
+TEST114,2024,Network,IP address,Gamaredon,Sandworm,Sandworm,Sandworm,Sandworm,Sandworm,Sandworm,APT29
+TEST115,2024,Network,IP address,Gamaredon,Sandworm,Sandworm,Sandworm,Sandworm,Sandworm,InvisiMole,APT29
+TEST116,2023,Network,Domain,Gamaredon,Gamaredon,Gamaredon,Gamaredon,GhostWriter,Gamaredon,Gamaredon,Gamaredon
+TEST117,2023,Network,Domain,Gamaredon,Gamaredon,Gamaredon,Gamaredon,GhostWriter,Gamaredon,Gamaredon,Gamaredon
+TEST118,2023,Network,IP address,Gamaredon,Sandworm,APT29,APT29,Sandworm,APT29,InvisiMole,Gamaredon
+TEST119,2024,Network,IP address,Gamaredon,Sandworm,Sandworm,Sandworm,Sandworm,Sandworm,InvisiMole,APT29
+TEST120,2023,Network,IP address,Gamaredon,Sandworm,Sandworm,Sandworm,Sandworm,Sandworm,InvisiMole,APT29
+TEST121,2023,Network,Domain,Gamaredon,Gamaredon,Gamaredon,Gamaredon,GhostWriter,Gamaredon,Gamaredon,Gamaredon
+TEST122,2024,Network,Domain,Gamaredon,GhostWriter,GhostWriter,GhostWriter,GhostWriter,GhostWriter,GhostWriter,GhostWriter
+TEST123,2024,Host,File,Gamaredon,APT28,APT28,APT28,APT28,APT28,APT28,Gamaredon
+TEST124,2023,Host,File,Gamaredon,APT28,APT28,APT28,APT28,APT28,APT28,Gamaredon
+TEST125,2023,Network,IP address,Gamaredon,Sandworm,Sandworm,Sandworm,Sandworm,Sandworm,InvisiMole,APT29
+TEST126,2024,Network,IP address,Gamaredon,Sandworm,Sandworm,Sandworm,Sandworm,Sandworm,InvisiMole,Gamaredon

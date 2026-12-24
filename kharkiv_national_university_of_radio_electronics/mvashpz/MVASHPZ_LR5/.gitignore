@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+.env.*
+data/
+docs/
+notebooks/threat_actors_classification.ipynb
+*.zip
+*.rar
